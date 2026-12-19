@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH Lucid Studio",
+    "description": "极简全画布动态视频/图片壁纸美化，支持 Liquid Glass SVG 液态玻璃折射、左下角上下文/速率/余额状态卡、4 视图 Token 与费用监控台，以及设置面板实时预览调节。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

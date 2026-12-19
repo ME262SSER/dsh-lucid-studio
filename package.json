@@ -1,0 +1,49 @@
+{
+  "name": "dsh-lucid-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimalist dynamic video & image wallpaper theme plugin for DeepSeek Harness Desktop with Liquid Glass SVG refraction, context/speed/balance dock, and 4-view Token & cost monitor dashboard.",
+  "author": "me262",
+  "license": "MIT",
+  "homepage": "https://github.com/ME262SSER/dsh-lucid-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ME262SSER/dsh-lucid-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ME262SSER/dsh-lucid-studio/issues"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-bundle",
+    "dsh-plugin",
+    "lucid-studio",
+    "theme",
+    "wallpaper",
+    "video-background",
+    "liquid-glass",
+    "token-monitor"
+  ]
+}

@@ -1,0 +1,23 @@
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp files
+*.log
+*.tmp-*
+*.swp
+
+# Local user settings & wallpaper media (never commit copyrighted videos)
+settings.json
+media/
+*.mp4
+*.webm
+*.mov
+*.m4v
+*.avi
+*.mkv
+
+# Keep README preview assets directory tracked
+!docs/assets/**
