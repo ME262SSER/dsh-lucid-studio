@@ -3,11 +3,14 @@
 简体中文 | [English](./README.en.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Sister Project: agy-lucid-studio](https://img.shields.io/badge/Sister%20Project-agy--video--theme-0ea5e9)](https://github.com/ME262SSER/agy-lucid-studio)
+[![Sister Project: agy-lucid-studio](https://img.shields.io/badge/Sister%20Project-agy--lucid--studio-0ea5e9)](https://github.com/ME262SSER/agy-lucid-studio)
 
 极简全画布动态视频 / 静态图片壁纸扩展包（`dsh.bundle`），适用于 **DeepSeek Harness Desktop**。融合 **Liquid Glass SVG 液态玻璃折射**、**左下角上下文 / 速率 / 余额状态卡** 与 **4 视图 Token 与费用监控台**，无需修改官方 `app.asar`。
 
 > 姊妹项目：如果你同时使用 **Google Antigravity 2.x**，欢迎查看视觉与交互 100% 对齐、共用本地壁纸库的 **[agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio)**。
+
+> [!IMPORTANT]
+> **强烈建议开启夜间 / 深色模式（Dark Mode）使用**：当前版本（v1.0.0）的**浅色模式（Light Mode）**适配不佳（DeepSeek Harness 端尤为明显），容易出现观感与对比度问题。请优先在 DeepSeek Harness 设置中切换为**夜间 / 深色模式**使用。
 
 ---
 
@@ -15,7 +18,7 @@
 
 - **零修改外部扩展包（`dsh.bundle`）**：基于标准 Cordis 外部插件规范运行，官方 `app.asar` 与安装包完全不受影响。
 - **可视化壁纸库与 HTTP 206 流式播放**：拖拽或一次多选导入壁纸至 `$DSH_HOME/dsh-lucid-studio/media`（默认 `~/.dsh/dsh-lucid-studio/media`），支持 16:9 缩略图画廊、下一张/随机切换、一键删除及本地回环 HTTP `206 Partial Content` 字节范围流式加载。
-- **Liquid Glass SVG 液态玻璃光学质感**：静态侧栏、底部输入框与状态卡配备 Chromium 原生 SVG `feDisplacementMap` 边缘折射、斜向反光与镜面棱边；滚动消息流、代码块与终端保持零模糊清晰呈现，自动适配浅色 / 深色双模式。
+- **Liquid Glass SVG 液态玻璃光学质感**：静态侧栏、底部输入框与状态卡配备 Chromium 原生 SVG `feDisplacementMap` 边缘折射、斜向反光与镜面棱边；滚动消息流、代码块与终端保持零模糊清晰呈现，针对夜间 / 深色模式深度调校（当前版本浅色模式尚不完善，建议开启深色模式）。
 - **播放、调色、构图与自动轮播**：支持 `0.25x` – `2.00x` 倍速、定格画面、静音与音量调节，亮度 / 对比度 / 饱和度、焦点（`posX` / `posY`）与缩放（`mediaScale`），以及启动 / 定时自动轮播（顺序或随机）。
 - **左下角状态卡 + 快捷控制台**：嵌入左侧栏底部账号上方，实时显示上下文占比、可拖动自动压缩阈值滑块、一键压缩、自动压缩开关、解码速率与余额；支持收起为单行胶囊，点击表盘按钮弹出液态玻璃快捷控制台。
 - **4 视图 Token 与费用监控台**：包含「总览」「调用明细」「工具与耗时」「全部会话」四个视图，支持今日 / 近 7 天 / 近 30 天 / 全部时间筛选与 **人民币（`¥`）/ 美元（`$`）** 切换；数据来自本地只读会话日志。

@@ -3,11 +3,14 @@
 [简体中文](./README.md) | English
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Sister Project: agy-lucid-studio](https://img.shields.io/badge/Sister%20Project-agy--video--theme-0ea5e9)](https://github.com/ME262SSER/agy-lucid-studio)
+[![Sister Project: agy-lucid-studio](https://img.shields.io/badge/Sister%20Project-agy--lucid--studio-0ea5e9)](https://github.com/ME262SSER/agy-lucid-studio)
 
 Minimalist full-canvas live video & static image wallpaper bundle (`dsh.bundle`) for **DeepSeek Harness Desktop**. Combines **Liquid Glass SVG refraction**, a **bottom-left Context / Speed / Balance status dock**, and a **4-view Token & Cost Monitor Dashboard** — with zero modifications to `app.asar`.
 
 > Sister project: If you also use **Google Antigravity 2.x**, check out **[agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio)** for matching visuals and a shared local wallpaper library.
+
+> [!IMPORTANT]
+> **Dark Mode Strongly Recommended**: Light Mode in `v1.0.0` is currently rough with poor contrast and visual consistency — especially on DeepSeek Harness Desktop. **Please switch to Dark Mode** in DeepSeek Harness settings for the intended Liquid Glass experience.
 
 ---
 
@@ -15,7 +18,7 @@ Minimalist full-canvas live video & static image wallpaper bundle (`dsh.bundle`)
 
 - **Zero Core Modifications (`dsh.bundle`)**: Delivered as a standard external Cordis plugin — `app.asar` remains completely untouched.
 - **Visual Wallpaper Library & HTTP 206 Range Streamer**: Drag-and-drop or multi-select import into `$DSH_HOME/dsh-lucid-studio/media` (`~/.dsh/dsh-lucid-studio/media`), 16:9 thumbnail gallery switcher, next/random buttons, delete action, and localhost HTTP `206 Partial Content` streaming.
-- **Liquid Glass SVG Optics**: Chromium SVG `feDisplacementMap` edge refraction, diagonal sheen, and specular bevel highlights on static sidebar, composer, and status dock panels; scrolling chat flow, code blocks, and terminals remain blur-free and crisp in both Light and Dark modes.
+- **Liquid Glass SVG Optics**: Chromium SVG `feDisplacementMap` edge refraction, diagonal sheen, and specular bevel highlights on static sidebar, composer, and status dock panels; scrolling chat flow, code blocks, and terminals remain blur-free and crisp tuned primarily for Dark Mode (Light Mode is still rough in v1.0.0).
 - **Playback, Grading, Framing & Auto-Rotation**: Tune playback speed (`0.25x` – `2.00x`), pause/freeze frame, mute & volume, brightness/contrast/saturation, focal point (`posX` / `posY`), zoom scale (`mediaScale`), and startup or timed auto-rotation (sequential/random).
 - **Bottom-Left Status Dock + Quick Studio Popover**: Docked above the Account menu in the left sidebar, showing context %, draggable auto-compact threshold, one-click compact, auto-compact toggle, decode speed, and balance. Collapses into a single-line pill and opens a Liquid Glass Quick Studio popover via the gauge button.
 - **4-View Token & Cost Monitor Dashboard**: Overview, Request Logs, Tools & Timing, and All Sessions with Today / 7d / 30d / All filters and **CNY (`¥`) / USD (`$`)** currency switching, parsed locally from read-only session logs.
