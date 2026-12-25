@@ -28,21 +28,19 @@ Minimalist full-canvas live video & static image wallpaper bundle (`dsh.bundle`)
 
 ## Preview
 
-> Screenshots and demo GIFs will be placed in `docs/assets/` (no copyrighted third-party wallpaper videos are bundled in this repository).
+> Demo wallpapers shown in these screenshots are for UI preview only and are not bundled in this repository.
 
-<!--
-### 1. Main UI (Live Wallpaper + Liquid Glass + Status Dock)
-![Main UI](./docs/assets/preview-main.png)
+### 1. Main UI (Ocean Sunset Live Wallpaper + Liquid Glass Composer)
+![Main UI - Ocean Sunset](./docs/assets/preview-home-sunset.jpg)
 
-### 2. Quick Studio Popover
-![Quick Studio Popover](./docs/assets/preview-popover.png)
+### 2. Main UI (Space Waves + SVG Liquid Glass Edge Refraction)
+![Main UI - Space Waves Liquid Glass Refraction](./docs/assets/preview-home-space.jpg)
 
 ### 3. 4-View Token & Cost Monitor Dashboard
-![Monitor Dashboard](./docs/assets/preview-monitor.png)
+![Monitor Dashboard](./docs/assets/preview-monitor.jpg)
 
-### 4. Live Settings Preview
-![Settings Live Preview](./docs/assets/preview-settings.png)
--->
+### 4. Settings Gallery & Translucent Live Preview
+![Settings Live Preview](./docs/assets/preview-settings.jpg)
 
 ---
 
