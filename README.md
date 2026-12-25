@@ -30,6 +30,9 @@
 
 > 演示壁纸仅用于界面效果展示，本仓库不包含任何第三方受版权保护的壁纸视频素材。
 
+### 动态效果演示（雪林壁纸 + 液态玻璃侧栏 + 状态卡展开 / 收起）
+![Live Demo](./docs/assets/preview-demo.webp)
+
 ### 1. 主界面（海上日落动态壁纸 + 液态玻璃输入框）
 ![Main UI - Ocean Sunset](./docs/assets/preview-home-sunset.jpg)
 

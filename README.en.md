@@ -30,6 +30,9 @@ Minimalist full-canvas live video & static image wallpaper bundle (`dsh.bundle`)
 
 > Demo wallpapers shown in these screenshots are for UI preview only and are not bundled in this repository.
 
+### Live Demo (Snowy Wallpaper + Liquid Glass Sidebar + Collapsible Status Dock)
+![Live Demo](./docs/assets/preview-demo.webp)
+
 ### 1. Main UI (Ocean Sunset Live Wallpaper + Liquid Glass Composer)
 ![Main UI - Ocean Sunset](./docs/assets/preview-home-sunset.jpg)
 
